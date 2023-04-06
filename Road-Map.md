@@ -40,3 +40,27 @@ The Stone Lady and The Black Knight (enemy concepts)
 ## Refurbishing nonviable mechanics
 ### Firearms
 Firearms are typically considered not worth the risk or the focus required to negate that risk. I believe changing the mechanic so that on a missed roll the ammo is not consumed (could add a "Fizzle" effect) could make guns more viable.
+
+## New Characters
+There are four new characters planned, my rough ideas for what they might be are as follows:
+
+### The Witcher
+The witcher specializes in taking down enemies that no one else wants to or can. He receives a hefty damage bonus against Dark type enemies and Scourges. I would like to make the witcher a character that incentivizes a solo run, or splitting the group up and having the witcher on his own. I.e. lots of special skill tree unlocks that require the witcher to take down bosses alone.
+
+### The Tinker
+The tinker is all about enhancing the capabilities of the rest of his group.
+Possible skills:
+- Energize: The party's damage, armor, and resist is increased based on the amount of focus the tinker has.
+- Item repair: Can use focus to repair broken items
+
+### The Rogue
+The rogue is all about speed, counterattacks, and crits.
+Possible skills:
+- Feint: When the rogue dodges an attack, she is rushed to the front of the combat queue. 
+
+### The Musketeer
+Its all in the name
+Possible skills:
+- Firearms specialist: Begins every fight with 2 ammo instead of 1
+
+### Kobold character?
