@@ -19,3 +19,24 @@ Rough idea:
   - The Trapper might receive a special bonuses for taking down a polar bear in single combat.
   - The Gladiator could unlock a bonus for clearing an arena solo
   - etc.
+
+I am particularly excited about this, I think it would be allot of fun to have mini-achievements for each character to add some spice. 
+
+However with 14 characters in the game, and at least 12 unlocks per tree I am going to need allot of help designing the trees. Of course, half of those unlocks will be simple stat modifiers, and many of the rest can be special stat modifiers or existing passives (e.g. refocus, entertain, etc.). But don't hesitate to suggest new abilities! I worked hard to make a special system that allows me to add skills to the game much more easily. Not everything is doable, but I'd appreciate whatever suggestions people might have.
+
+### Gods of Fahrul 
+This is what I intend the main feature of 0.3 to be: game elements that build on the idea of the Sanctums belonging to ancient gods of Fahrul. I want to add more interaction between the character and the world around them by making the forces of the world enhance the player's abilities but also bring new challenges.
+
+The game elements I plan on adding:
+1. Special skills that the god bestows on their devotee/paragon. I have some ideas on what skills these might be: 
+<img src="https://user-images.githubusercontent.com/30760231/230487596-08458fe2-cc22-435b-aeeb-1ed283b4a9d8.png" width=50% height=50%>
+
+2. Unique and powerful enemies that have sword to destroy the ancient gods. At some point in the game, you may encounter one of these bosses and be required to defend your sanctum from destruction.  
+<img src="https://user-images.githubusercontent.com/30760231/230488598-63251527-70ec-4602-ab8d-6a9471579a98.png" width=20% height=20%>
+<img src="https://user-images.githubusercontent.com/30760231/230488614-4dc33fa5-cbe9-4f7c-8aaf-06e236961078.png" width=20% height=20%>  
+
+The Stone Lady and The Black Knight (enemy concepts)
+
+## Refurbishing nonviable mechanics
+### Firearms
+Firearms are typically considered not worth the risk or the focus required to negate that risk. I believe changing the mechanic so that on a missed roll the ammo is not consumed (could add a "Fizzle" effect) could make guns more viable.
