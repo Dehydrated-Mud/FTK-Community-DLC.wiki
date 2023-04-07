@@ -31,7 +31,7 @@ The game elements I plan on adding:
 1. Special skills that the god bestows on their devotee/paragon. I have some ideas on what skills these might be: 
 <img src="https://user-images.githubusercontent.com/30760231/230487596-08458fe2-cc22-435b-aeeb-1ed283b4a9d8.png" width=50% height=50%>
 
-2. Unique and powerful enemies that have sword to destroy the ancient gods. At some point in the game, you may encounter one of these bosses and be required to defend your sanctum from destruction.  
+2. Unique and powerful enemies that have sworn to destroy the ancient gods. At some point in the game, you may encounter one of these bosses and be required to defend your sanctum from destruction. Each sanctum (ideally) would have a unique enemy (disciple) that would attempt to kill that sanctum's paragon.  
 <img src="https://user-images.githubusercontent.com/30760231/230488598-63251527-70ec-4602-ab8d-6a9471579a98.png" width=20% height=20%>
 <img src="https://user-images.githubusercontent.com/30760231/230488614-4dc33fa5-cbe9-4f7c-8aaf-06e236961078.png" width=20% height=20%>  
 
