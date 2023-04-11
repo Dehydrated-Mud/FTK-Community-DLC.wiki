@@ -1,5 +1,10 @@
 Welcome to the road map, a place to keep track of all the goals of the mod!
+## Tentative Timeline
+0.2 Skill Trees - Early May 2023  
+0.3 Balancing - May-August 2023  
+0.4 Shadow of the Gods - ?  
 
+# Planned Features
 ## A more interactive world
 ### Skill Trees
 Adding skill trees to the game is a mammoth of a task and will be the primary feature of 0.2. The rationale behind adding skill trees to the game is
@@ -25,7 +30,7 @@ I am particularly excited about this, I think it would be allot of fun to have m
 However with 14 characters in the game, and at least 12 unlocks per tree I am going to need allot of help designing the trees. Of course, half of those unlocks will be simple stat modifiers, and many of the rest can be special stat modifiers or existing passives (e.g. refocus, entertain, etc.). But don't hesitate to suggest new abilities! I worked hard to make a special system that allows me to add skills to the game much more easily. Not everything is doable, but I'd appreciate whatever suggestions people might have.
 
 ### Gods of Fahrul 
-This is what I intend the main feature of 0.3 to be: game elements that build on the idea of the Sanctums belonging to ancient gods of Fahrul. I want to add more interaction between the character and the world around them by making the forces of the world enhance the player's abilities but also bring new challenges.
+This is what I intend the main feature of 0.4 to be: game elements that build on the idea of the Sanctums belonging to ancient gods of Fahrul. I want to add more interaction between the character and the world around them by making the forces of the world enhance the player's abilities but also bring new challenges.
 
 The game elements I plan on adding:
 1. Special skills that the god bestows on their devotee/paragon. I have some ideas on what skills these might be: 
@@ -41,6 +46,17 @@ The Stone Lady and The Black Knight (enemy concepts)
 ### Firearms
 Firearms are typically considered not worth the risk or the focus required to negate that risk. I believe changing the mechanic so that on a missed roll the ammo is not consumed (could add a "Fizzle" effect) could make guns more viable.
 
+## Balancing
+Progress on the mod will slow to a crawl in the summer as I prepare to defend my thesis. Over the three months I will focus development on tweaks to characters, items, and skill trees in order to maximize the play-ability of the game. In addition to overall balancing, the following areas will receive special attention:
+
+### Speed Meta
+It is universally accepted that speed is the true king of Fahrul. It is a difficult problem to solve because speed's role is fundamental to the gameplay as speed is what defines the flow of battle. However this is precisely what makes it too powerful. We will explore possibilities that allow players to make slow builds that are still viable.
+
+One possible way to do this is to make the speed of a character in battle decay every round, with the rate of decay being determined by their vitality. Thus characters like Hunter and Gladiator would start the battle being much faster than the tanks, but the tanks' stamina will allow them to outperform the fast characters in long, drawn out battles. 
+![image](https://user-images.githubusercontent.com/30760231/231039859-f2c54df5-a2d2-4b9c-b073-2ce765bd78f2.png)
+https://www.desmos.com/calculator/yxqwjpob25
+
+### Slow/Reset Meta
 ## New Characters
 There are four new characters planned, my rough ideas for what they might be are as follows:
 
@@ -64,3 +80,5 @@ Possible skills:
 - Firearms specialist: Begins every fight with 2 ammo instead of 1
 
 ### Kobold character?
+
+## QoL Improvements
