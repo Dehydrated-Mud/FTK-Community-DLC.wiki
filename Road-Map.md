@@ -42,10 +42,15 @@ The game elements I plan on adding:
 
 The Stone Lady and The Black Knight (enemy concepts)
 
-## Refurbishing nonviable mechanics
+## Reworking nonviable mechanics
 ### Firearms
 Firearms are typically considered not worth the risk or the focus required to negate that risk. I believe changing the mechanic so that on a missed roll the ammo is not consumed (could add a "Fizzle" effect) could make guns more viable.
 
+### Weapon Switching
+Switching weapons in the middle of combat is only viable in emergencies. However, it may be fun to reduce the penalty for weapon switching to allow players to utilize multiple strategies in the same battle. However, whatever the design choice, we must ensure that weapon switching cannot be abused. Several possibilities:
+- Switching weapons does not skip your turn, but you may only use the default attack of the weapon you switched to
+- Switching weapons does not skip your turn, but there is an accuracy penalty
+Problematically, I believe the reason your turn gets skipped in the first place is because the game needs to know what weapon you have *before* you get your turn in combat. Perhaps this could be solved with rush.
 ## Balancing
 Progress on the mod will slow to a crawl in the summer as I prepare to defend my thesis. Over the three months I will focus development on tweaks to characters, items, and skill trees in order to maximize the play-ability of the game. In addition to overall balancing, the following areas will receive special attention:
 
