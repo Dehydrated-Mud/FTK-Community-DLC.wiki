@@ -61,6 +61,10 @@ One possible way to do this is to make the speed of a character in battle decay 
 ![image](https://user-images.githubusercontent.com/30760231/231039859-f2c54df5-a2d2-4b9c-b073-2ce765bd78f2.png)
 https://www.desmos.com/calculator/yxqwjpob25
 
+### Combat flow
+At present the best strategy is to nuke enemies before they can do damage to you. Even with the introduction of the Paladin and the new taunt this is still largely true. This contributes to making speed king, but moreover it makes spending a turn to buff your team (armor up, evade up, etc.) almost always useless, especially when you factor in that these buffing abilities are low probability and require focus. 
+
+A potential solution could be to slow combat down a little, perhaps be reducing damage or increasing overall HP. Limiting the player's ability to nuke enemies could open up new possibilities, as well as make weapons like muskets a little more unique.
 ### Slow/Reset Meta
 ## New Characters
 There are four new characters planned, my rough ideas for what they might be are as follows:
