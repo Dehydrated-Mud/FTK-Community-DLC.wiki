@@ -51,6 +51,10 @@ Switching weapons in the middle of combat is only viable in emergencies. However
 - Switching weapons does not skip your turn, but you may only use the default attack of the weapon you switched to
 - Switching weapons does not skip your turn, but there is an accuracy penalty
 Problematically, I believe the reason your turn gets skipped in the first place is because the game needs to know what weapon you have *before* you get your turn in combat. Perhaps this could be solved with rush.
+
+### Treasure Hunter
+I keep forgetting she exists.
+
 ## Balancing
 Progress on the mod will slow to a crawl in the summer as I prepare to defend my thesis. Over the three months I will focus development on tweaks to characters, items, and skill trees in order to maximize the play-ability of the game. In addition to overall balancing, the following areas will receive special attention:
 
