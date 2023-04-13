@@ -99,3 +99,5 @@ Possible skills:
 Hildebrant's Cellar is an incomplete game-mode in the sense that there are mechanics that work fine in normal dungeons but do not behave properly in an infinite dungeon. The first of these was Find Herbs only being able to proc one time for the entire run.
 
 The cellar does not get special treatment when it comes to goblin merchants. In normal dungeons the goblin merchant's stock is limited so that you can't shop around in dungeons and find whatever items you want. This mechanic carries over to Hildebrant's cellar where it is not needed, and hampers the player's ability to explore various strategies with different items.
+
+When a player dies, and the life pool is empty, the player's inventory should be dropped to the other players.
